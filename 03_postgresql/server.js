@@ -57,8 +57,8 @@ router.put("/cars/:id", async (req, res) => {
   }
 
   const { make, model, year, price } = req.body;
-  const patch = {};
-  if (make !== undefined) patch.make = make;
+  const patch = {};       // Create an empty patch object(only include fields to be updated as said by the client)
+  if (make !== undefined) patch.make = make;       
   if (model !== undefined) patch.model = model;
   if (year !== undefined) patch.year = parseInt(year);
   if (price !== undefined) patch.price = parseFloat(price);
