@@ -18,7 +18,7 @@ const App = () => {
       <h1>This is the Car API App</h1>
       <ul>
       {cars.map(car => (
-        <Cars key={car.id} car={car}/>
+        <Cars key={car.id} {...car}/>
       ))}
         </ul>
     </div>
