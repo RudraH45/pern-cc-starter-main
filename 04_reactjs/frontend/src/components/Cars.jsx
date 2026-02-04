@@ -5,6 +5,7 @@ const Cars = ({make, model, year, price}) => {
     
 
     return (
+        <ul>
         <li>
             <p>Make: {make}</p>
             <p>Model: {model}</p>
@@ -12,6 +13,7 @@ const Cars = ({make, model, year, price}) => {
             <p>Price: ${price}</p>
         
         </li>  
+        </ul>
     )
 }
 
